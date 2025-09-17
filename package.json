@@ -15,7 +15,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "start": "sass sass/main.scss style.css -w"
+    "start": "node init && sass sass/main.scss style.css -w"
   },
   "devDependencies": {
     "sass": "^1.92.1"
